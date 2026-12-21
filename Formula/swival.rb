@@ -1,8 +1,8 @@
 class Swival < Formula
   desc "Small, powerful CLI coding agent for open AI models"
   homepage "https://swival.dev/"
-  url "https://github.com/Swival/swival/archive/refs/tags/1.9.9.tar.gz"
-  sha256 "89c4aab4ea363ad53495e1f8100b9b02cdd3b50e530dc82cf86529e6c0406435"
+  url "https://github.com/Swival/swival/archive/refs/tags/2.0.0.tar.gz"
+  sha256 "39356dce80defee13ca468d736b73c128060a082a49423595d10d25b0ca814e1"
   license "MIT"
 
   depends_on "go" => :build
